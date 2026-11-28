@@ -17,7 +17,7 @@ if str(PROJECT_ROOT) not in sys.path:
 from backend.config import Config
 
 
-def run_server(host: str, port: int, threads: int = 8, workers: int = 4, server_type: str = "auto"):
+def run_server(host: str, port: int, threads: int = 2, workers: int = 1, server_type: str = "auto"):
     """Starts the production WSGI server."""
     os_name = platform.system().lower()
     selected_server = server_type.lower()
